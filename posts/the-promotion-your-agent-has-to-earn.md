@@ -4,7 +4,7 @@ description: Software borrowed the word "promotion" from school and kept the cer
 publishDate: 2026-09-03
 category: product
 tags: [evals, environments, agents, quality]
-author: dilhan
+author: team-tamtree
 hero: ../images/hero-promotion-gate.png
 heroAlt: >-
   "Promotion is earned. Not clicked." above a glowing sci-fi gate labeled

@@ -4,7 +4,7 @@ description: Most businesses we talk to have a strategy and hours of video, and 
 publishDate: 2026-11-03
 category: product
 tags: [brands, social video, approvals]
-author: dilhan
+author: team-tamtree
 ---
 
 Ask a small business owner whether they have a brand strategy and most will say

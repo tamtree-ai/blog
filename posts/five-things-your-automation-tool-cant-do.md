@@ -4,7 +4,7 @@ description: Not a feature grid. Five things that are hard for a task-runner arc
 publishDate: 2026-09-03
 category: product
 tags: [comparison, n8n, zapier, make, positioning]
-author: dilhan
+author: team-tamtree
 hero: ../images/hero-durable-runs.png
 heroAlt: A three-step run — fetch invoices, classify, post to ledger — with a dashed loop showing the third step failing once with a 502 and succeeding on its second attempt.
 ---

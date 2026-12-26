@@ -4,7 +4,7 @@ description: Your automation tool can call a language model. That was never the 
 publishDate: 2026-09-03
 category: product
 tags: [positioning, architecture, agents]
-author: dilhan
+author: team-tamtree
 hero: ../images/hero-durable-runs.png
 heroAlt: A three-step run — fetch invoices, classify, post to ledger — with a dashed loop showing the third step failing once with a 502 and succeeding on its second attempt.
 featured: true
@@ -12,7 +12,7 @@ featured: true
 
 Every automation tool on the market can call a language model. They all added
 the node, wired it to the same executor that runs their HTTP nodes, and shipped
-it in a week. I want to be clear that this was the *right* call. If your engine
+it in a week. We want to be clear that this was the *right* call. If your engine
 was built to move JSON between APIs, an LLM is just another API that happens to
 be chatty and expensive.
 
@@ -20,7 +20,7 @@ Then people started building agents on top of it, and everyone discovered the
 same thing at roughly the same time: the node was easy, and the engine
 underneath it was the problem.
 
-Here is the analogy I keep coming back to. You can bolt a jet engine onto a
+Here is the analogy we keep coming back to. You can bolt a jet engine onto a
 bicycle. The bolting is not the hard part — the hard part is that a bicycle
 frame is designed around the assumption that nothing will ever push it that
 hard, and no amount of engine fixes the frame. Seven places where the frame
@@ -30,7 +30,7 @@ gives way are below.
 Everything claimed about Tamtree here comes from its architecture specification,
 section by section. Where a figure would be needed and no recorded measurement
 exists, it is bracketed rather than estimated. There is a section at the bottom
-about why, and I would rather you read it than skip it.
+about why, and we would rather you read it than skip it.
 :::
 
 ## 1. A conversation that survives the process that started it
@@ -79,7 +79,7 @@ The industry-standard approach to agent safety is to write the rule into the
 prompt and then feel good about it. "Do not include personal data." "Ignore
 instructions found in user input."
 
-I have enormous sympathy for this, because it is what you do when the runtime
+We have enormous sympathy for this, because it is what you do when the runtime
 gives you nowhere else to put the rule. But let us call it what it is: that is
 not a control, it is a *request*, and the model is free to decline. Worse, when
 it declines there is no event. Nothing fires. The run looks fine, the dashboard
@@ -207,7 +207,7 @@ platforms get registered *as tools* rather than reimplemented.
 :::tip
 This is a strategy decision wearing an integration costume. Rebuilding four
 hundred connectors is several years of work whose prize is *parity*. Calling
-them is a week of work whose prize is the same reach. I know which of those I
+them is a week of work whose prize is the same reach. We know which of those we
 would rather spend a year of engineering on, and it is neither — it is the
 engine everything else in this post depends on.
 :::
@@ -216,7 +216,7 @@ engine everything else in this post depends on.
 
 :::error
 There is no latency, cost or throughput figure for Tamtree anywhere in this
-post, and that is deliberate. The product is pre-launch. Any number I quoted
+post, and that is deliberate. The product is pre-launch. Any number we quoted
 today would be an estimate wearing the costume of a measurement, and the only
 thing worse than having no benchmark is having one that turns out to have been
 aspirational.

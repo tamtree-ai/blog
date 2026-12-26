@@ -4,7 +4,7 @@ description: Nobody doubts the intern is brilliant. You would still onboard them
 publishDate: 2026-12-26
 category: product
 tags: [ai strategy, workflows, planning, approvals]
-author: dilhan
+author: team-tamtree
 ---
 
 Imagine you've just hired an intern, and they are absurdly smart. They've read
@@ -20,10 +20,10 @@ them.
 
 That is roughly how many of us have brought AI into our companies. We bought the
 licence, gave everyone a login and waited. When it went well we called it magic,
-and when it went badly we said it wasn't ready. For FY27, I'd like us to think
-about it differently: **you've hired a hypersmart intern. Now manage them.**
+and when it went badly we said it wasn't ready. For FY27, we'd like to suggest
+thinking about it differently: **you've hired a hypersmart intern. Now manage them.**
 
-I'm not alone in this. In Harvard Business Review this March, Joseph Fuller
+We're not alone in this. In Harvard Business Review this March, Joseph Fuller
 [argued for treating AI agents](https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/create-onboarding-plan-ai-agents)
 "less like new technology and more like employees", with defined roles, clear
 boundaries and regular evaluation. McKinsey looked at more than 50 agentic AI

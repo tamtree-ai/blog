@@ -4,7 +4,7 @@ description: Not a feature grid. Four questions whose answers are settled by arc
 publishDate: 2026-09-01
 category: architecture
 tags: [comparison, n8n, zapier, make]
-author: dilhan
+author: team-tamtree
 hero: ../images/hero-compare.png
 heroAlt: Three columns comparing flow automation, agent frameworks and Tamtree across four capabilities, with ticks and crosses.
 ---
@@ -27,7 +27,7 @@ of that specification — n8n is studied as a benchmark and nothing of its
 implementation is used. Claims about hosted platforms are kept at the level of
 architectural posture their own public documentation describes, and anything
 narrower than that is marked `[unverified]` rather than guessed at. If you find
-something here that is wrong, that is a bug and I would genuinely like to hear
+something here that is wrong, that is a bug and we would genuinely like to hear
 about it.
 :::
 
@@ -203,7 +203,7 @@ tooling preference. It is an incident with a date on it.
 Tamtree is pre-launch. Nothing above should be read as a claim that it is
 already doing all of this at your scale — the specification is settled, the
 implementation is in progress, and the numbers will be published when they come
-from recorded runs rather than from optimism. Ask me again when there are
+from recorded runs rather than from optimism. Ask us again when there are
 brackets to remove.
 :::
 

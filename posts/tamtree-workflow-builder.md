@@ -4,7 +4,7 @@ description: Anyone can make the first five minutes of a workflow builder feel g
 publishDate: 2026-09-02
 category: engineering
 tags: [builder, expressions, dx]
-author: dilhan
+author: team-tamtree
 hero: ../images/hero-builder-canvas.png
 heroAlt: A workflow canvas with a webhook trigger feeding two parallel agent nodes into a blocking human approval step, one node selected for editing.
 ---
@@ -14,7 +14,7 @@ which is a terrible benchmark, because *the first thing always works*. Every
 tool in this category nails the first five minutes. That is what the first five
 minutes are for.
 
-The question I care about is day forty. The flow has eleven nodes now. There is
+The question we care about is day forty. The flow has eleven nodes now. There is
 a loop. There is a retry that fires maybe twice a week for reasons nobody has
 fully established. The person who built it has moved teams, and someone else is
 on call at 2am looking at it for the first time.
