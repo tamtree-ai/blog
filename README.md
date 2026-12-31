@@ -9,6 +9,7 @@ published at `tamtree.io/blog/<slug>/`, and its Markdown source at `tamtree.io/b
 
 | Date | Post | Topic |
 |---|---|---|
+| 2026-12-31 | [A new way of thinking for 2027](https://www.tamtree.io/blog/a-new-way-of-thinking/) | Deciding where a person keeps the final say, and letting agents do the preparation |
 | 2026-09-03 | [Seven things an automation tool structurally cannot do](https://www.tamtree.io/blog/what-automation-tools-cannot-do/) | Seven limits of an automation tool that calls an LLM, each one a wall in the engine rather than a missing feature |
 | 2026-09-03 | [The promotion your agent has to earn](https://www.tamtree.io/blog/the-promotion-your-agent-has-to-earn/) | What changes when an AI agent has to pass an eval gate before it reaches production |
 | 2026-09-03 | [5 things Zapier, n8n and Make can't do](https://www.tamtree.io/blog/five-things-your-automation-tool-cant-do/) | Five things a task-runner architecture finds hard to add, explained without jargon |
